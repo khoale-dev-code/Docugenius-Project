@@ -119,24 +119,6 @@ npm run dev
 
 ---
 
-## 🎬 Demo
-
-<div align="center">
-
-### Upload → Process → Chat
-
-![Demo Flow](https://via.placeholder.com/800x450/6366F1/FFFFFF?text=1.+Upload+Document)
-
-![Processing](https://via.placeholder.com/800x450/8B5CF6/FFFFFF?text=2.+AI+Processing)
-
-![Chat Interface](https://via.placeholder.com/800x450/EC4899/FFFFFF?text=3.+Chat+%26+Interact)
-
-**[🎥 Watch Full Demo](#)** | **[🌐 Try Live Demo](#)**
-
-</div>
-
----
-
 ## 📚 Documentation
 
 ### 🏗️ Project Structure
